@@ -1,0 +1,65 @@
+name: Refresh Midnight Contribution City
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 9 * * *"
+  push:
+    branches: [main, midnight-architect]
+    paths:
+      - ".github/workflows/contribution-city.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  city:
+    if: github.repository == 'aymeeflores/aymeeflores'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
+
+      - name: Configure Midnight Architect colors
+        run: |
+          cat > city-settings.json <<'EOF'
+          {
+            "type": "normal",
+            "fileName": "profile-midnight.svg",
+            "backgroundColor": "#131120",
+            "foregroundColor": "#F2EFFA",
+            "strongColor": "#DAC5FF",
+            "weakColor": "#B4A6C6",
+            "radarColor": "#80E0CD",
+            "growingAnimation": true,
+            "contribColors": [
+              "#29233B",
+              "#514075",
+              "#8062AD",
+              "#B18AE9",
+              "#E2C5FF"
+            ]
+          }
+          EOF
+
+      - name: Generate contribution city
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: aymeeflores
+          SETTING_JSON: city-settings.json
+
+      - name: Save contribution city
+        run: |
+          rm -f city-settings.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib/profile-midnight.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Refresh Midnight contribution city"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
