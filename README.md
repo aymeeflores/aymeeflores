@@ -1,29 +1,65 @@
-<h1 align="center">Hi 👋, I'm Aymee</h1>
-<h3 align="center">Full Stack Developer | Cruise Enthusiast | Certified Scrum Master | Lifelong Learner</h3>
-
-- 🔭 I’m currently working on **SQL, AMPScript, MarTech**
-
-- 🌱 I’m currently learning **SQL, Next.JS**
-
-- 👯 I’m looking to collaborate on **MarTech Projects**
-
-- 🤝 I’m looking for help with **Drawing sea routes on Google Maps**
-
-- 💬 Ask me about **HTML, CSS, AMPScript, SFMC**
-
-- 📫 How to reach me **https://www.linkedin.com/in/aymeeflores/**
-
-- 📄 Know about my experiences [https://www.linkedin.com/in/aymeeflores/](https://www.linkedin.com/in/aymeeflores/)
-
-- ⚡ Fun fact **I am really funny :)**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/aymeeflores" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aymeeflores" height="30" width="40" /></a>
+<p align="center">
+  <img src="./assets/midnight-header.svg" alt="Aymee Flores | Product engineering, CRM platforms and applied AI" width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/aymeeflores/">LinkedIn</a> ·
+  <a href="https://github.com/aymeeflores?tab=repositories">Repositories</a> ·
+  Certified Scrum Master
+</p>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/aymeeflores"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="aymeeflores" /></a></p><br><br>
+### Hi, I’m Aymee.
+
+I'm a product specialist working at the intersection of **enterprise CRM, product engineering and intelligent automation**.
+
+A decade in the cruise industry has taught me that the best technology starts with understanding the people, processes and business it serves. My background spans marketing technology, Salesforce platforms and web development; today, I translate complex operational needs into practical digital solutions and explore how AI can make enterprise systems more useful.
+
+I'm especially interested in the space where platform engineering, product ownership and experience design meet.
+
+### My technical ecosystem
+
+| Enterprise platforms | Application development | Product & intelligent automation |
+| :--- | :--- | :--- |
+| Salesforce CRM · Experience Cloud · Service Cloud | JavaScript · HTML/CSS · React · Next.js | Agile · Scrum · Jira · Requirements |
+| SOQL · Flow · Apex fundamentals | SQL · REST APIs · Git | AI agents · MCP · Workflow design |
+| Marketing Cloud · AMPscript · Journey Builder | UI prototyping · Data validation | Systems thinking · UAT · Product discovery |
+
+### What I'm exploring
+
+- **Intelligent enterprise systems** — agent-assisted workflows, practical AI integration and automation with the right human oversight.
+- **CRM architecture** — more maintainable platform design, smarter routing and connected customer experiences.
+- **Maritime technology** — bringing industry knowledge and software together to rethink operational challenges.
+- **Product engineering** — building the right thing, not just building the thing right.
+
+Much of my professional work lives in enterprise repositories. This is my personal space for experiments, learning and independent projects.
+
+### Contribution city
+
+My GitHub activity, reimagined as a little isometric city.
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-midnight.svg" alt="3D GitHub contribution calendar, refreshed by GitHub Actions" width="100%" />
+</p>
+
+### My GitHub story
+
+<p align="center">
+  <a href="https://github.com/parvez/gitreel">
+    <img src="https://gitreel.banners.sh/story/aymeeflores?chapters=beginning,crown-jewel,languages,this-year,summary&amp;poster=summary" alt="Animated GitHub story reel: profile history, public projects, languages and activity" width="100%" />
+  </a>
+</p>
+
+<p align="center"><sub>Contribution city: <a href="https://github.com/yoshi389111/github-profile-3d-contrib">GitHub Profile 3D Contrib</a> · Story reel: <a href="https://github.com/parvez/gitreel">GitReel</a>. These reflect publicly visible GitHub activity, not the full scope of my professional work.</sub></p>
+
+<details>
+<summary>After hours</summary>
+
+<p align="center">
+  <img src="./assets/cyber-arcade.svg" alt="Side quest: Curiosity is my favorite technology. Build, explore, level up, repeat." width="100%" />
+</p>
+
+When I'm not thinking about platforms, you'll find me exploring game worlds, creative projects, the ocean, or whatever rabbit hole curiosity takes me down next.
+
+</details>
+
+<p align="center"><sub>Thanks for stopping by. Let's <a href="https://www.linkedin.com/in/aymeeflores/">connect</a>.</sub></p>

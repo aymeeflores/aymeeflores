@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="156" viewBox="0 0 960 156" role="img" aria-labelledby="title desc">
+  <title id="title">Side quest — Curiosity is my favorite technology</title>
+  <desc id="desc">A nostalgic violet and teal arcade footer with an original pixel-art controller and animated stars.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100e1c"/><stop offset="1" stop-color="#25143c"/></linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#8a70c4" opacity=".09"/></pattern>
+    <style>
+      .twinkle {animation:twinkle 2.8s ease-in-out infinite;}
+      .twinkle2 {animation:twinkle 3.6s .9s ease-in-out infinite;}
+      @keyframes twinkle { 0%,100%{opacity:.38} 50%{opacity:1} }
+      @media (prefers-reduced-motion: reduce) { .twinkle,.twinkle2 {animation:none;} }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="958" height="154" rx="12" fill="url(#bg)" stroke="#57466f"/>
+  <rect x="2" y="2" width="956" height="152" rx="12" fill="url(#scan)"/>
+  <path d="M24 43V24H148 M812 132H936V113" fill="none" stroke="#9b72ec" stroke-width="2"/>
+  <g transform="translate(47 45)" shape-rendering="crispEdges">
+    <path d="M8 8H96V16H112V24H120V40H128V72H120V80H96V72H88V64H40V72H32V80H8V72H0V40H8Z" fill="#30214c" stroke="#b596fa" stroke-width="3"/>
+    <path d="M24 24H40V36H52V52H40V64H24V52H12V36H24Z" fill="#d1b7ff"/>
+    <rect x="86" y="27" width="12" height="12" fill="#76e1c9"/>
+    <rect x="101" y="43" width="12" height="12" fill="#f0a5dc"/>
+    <path d="M50 27H58M65 27H73" stroke="#e0d3ff" stroke-width="3"/>
+    <rect class="twinkle" x="60" y="44" width="7" height="7" fill="#86e5d2"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+    <text x="202" y="49" font-size="13" letter-spacing="3.6" fill="#79e8ce">SIDE QUEST / PLAYER 01</text>
+    <text x="201" y="83" font-size="26" font-weight="bold" fill="#f0eaff">Curiosity is my favorite technology.</text>
+    <text x="202" y="112" font-size="13" fill="#c8aadf" letter-spacing=".8">BUILD  ·  EXPLORE  ·  LEVEL UP  ·  REPEAT</text>
+  </g>
+  <g shape-rendering="crispEdges">
+    <path class="twinkle2" d="M865 35H871V43H879V49H871V57H865V49H857V43H865Z" fill="#f0c4f7"/>
+    <path class="twinkle" d="M915 65H919V71H925V75H919V81H915V75H909V71H915Z" fill="#78e5cd"/>
+    <path class="twinkle" d="M837 106H842V113H849V118H842V125H837V118H830V113H837Z" fill="#b796ff"/>
+  </g>
+</svg>
