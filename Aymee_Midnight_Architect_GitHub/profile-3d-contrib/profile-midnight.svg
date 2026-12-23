@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
+  <title id="title">Contribution city — awaiting first data refresh</title>
+  <desc id="desc">A decorative miniature city skyline; this is not real activity data. The GitHub Actions workflow will replace it with an actual contribution calendar.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10131f"/><stop offset="1" stop-color="#21162f"/></linearGradient><pattern id="gr" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a8a0d7" opacity=".1"/></pattern></defs>
+  <rect x="1" y="1" width="958" height="218" rx="12" fill="url(#bg)" stroke="#57466f"/>
+  <rect x="2" y="2" width="956" height="216" rx="12" fill="url(#gr)"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="46" y="62" font-size="15" letter-spacing="2.4" fill="#c4a6f4">CONTRIBUTION CITY</text>
+    <text x="45" y="102" font-size="28" font-weight="700" fill="#f3effb">Awaiting first data refresh.</text>
+    <text x="46" y="135" font-size="16" fill="#c5bed6">The workflow will replace this illustration</text>
+    <text x="46" y="159" font-size="16" fill="#c5bed6">with your actual GitHub contribution calendar.</text>
+    <text x="46" y="191" font-size="12" fill="#a99cbd">ILLUSTRATION ONLY · NO ACTIVITY DATA</text>
+  </g>
+  <g stroke-width="1.2" stroke="#9f83d7" stroke-linejoin="round">
+    <path d="M560 174 710 105 909 159 760 215Z" fill="#1d1731" stroke="#625086"/>
+    <g><path d="M603 156 629 143 655 150 629 164Z" fill="#b89af0"/><path d="M603 156V181L629 189V164Z" fill="#49376e"/><path d="M629 164 655 150V175L629 189Z" fill="#70569f"/></g>
+    <g><path d="M657 99 681 86 708 94 683 107Z" fill="#d4b8ff"/><path d="M657 99V151L683 159V107Z" fill="#49376e"/><path d="M683 107 708 94V146L683 159Z" fill="#785cae"/></g>
+    <g><path d="M711 131 737 118 763 126 737 139Z" fill="#b89af0"/><path d="M711 131V168L737 176V139Z" fill="#49376e"/><path d="M737 139 763 126V163L737 176Z" fill="#70569f"/></g>
+    <g><path d="M756 64 782 51 808 59 782 72Z" fill="#e2ceff"/><path d="M756 64V139L782 147V72Z" fill="#574078"/><path d="M782 72 808 59V134L782 147Z" fill="#9472c9"/></g>
+    <g><path d="M803 142 829 129 855 137 829 150Z" fill="#b89af0"/><path d="M803 142V168L829 176V150Z" fill="#49376e"/><path d="M829 150 855 137V163L829 176Z" fill="#70569f"/></g>
+    <g><path d="M713 163 738 150 764 159 738 171Z" fill="#8766bf"/><path d="M713 163V186L738 194V171Z" fill="#392958"/><path d="M738 171 764 159V182L738 194Z" fill="#533b7d"/></g>
+  </g>
+</svg>
